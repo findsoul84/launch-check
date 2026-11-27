@@ -1,0 +1,16 @@
+{
+  "name": "launch-check",
+  "owner": {
+    "name": "findsoul84"
+  },
+  "metadata": {
+    "description": "A pre-launch check for web and app projects, explained in plain words."
+  },
+  "plugins": [
+    {
+      "name": "launch-check",
+      "source": "./plugins/launch-check",
+      "description": "Check a whole project before launch: bugs, leaked secrets, common security holes and vulnerable dependencies, explained in plain words."
+    }
+  ]
+}

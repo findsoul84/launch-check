@@ -1,0 +1,18 @@
+{
+  "name": "launch-check",
+  "version": "0.1.0",
+  "description": "Check a whole project before launch: bugs, leaked secrets, common security holes and vulnerable dependencies, explained in plain words.",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "code-review",
+    "launch",
+    "secrets",
+    "audit"
+  ],
+  "author": {
+    "name": "findsoul84",
+    "url": "https://github.com/findsoul84"
+  },
+  "homepage": "https://github.com/findsoul84/launch-check"
+}
