@@ -1,6 +1,6 @@
 {
   "name": "launch-check",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Check a whole project before launch: bugs, leaked secrets, common security holes and vulnerable dependencies, explained in plain words.",
   "license": "MIT",
   "keywords": [
